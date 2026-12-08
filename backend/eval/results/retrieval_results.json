@@ -1,0 +1,213 @@
+{
+  "run_at": "2026-11-02T10:29:15+00:00",
+  "embedder": "local-hash",
+  "chunks_indexed": 37,
+  "questions_answerable": 38,
+  "questions_unanswerable": 8,
+  "modes": {
+    "vector": {
+      "recall@1": 0.816,
+      "recall@3": 0.974,
+      "recall@5": 0.974,
+      "precision@1": 0.816,
+      "precision@3": 0.333,
+      "precision@5": 0.205,
+      "mrr": 0.877
+    },
+    "bm25": {
+      "recall@1": 0.816,
+      "recall@3": 0.974,
+      "recall@5": 1.0,
+      "precision@1": 0.816,
+      "precision@3": 0.333,
+      "precision@5": 0.211,
+      "mrr": 0.884
+    },
+    "hybrid": {
+      "recall@1": 0.868,
+      "recall@3": 0.974,
+      "recall@5": 1.0,
+      "precision@1": 0.868,
+      "precision@3": 0.333,
+      "precision@5": 0.211,
+      "mrr": 0.914
+    }
+  },
+  "failures": {
+    "vector": [
+      {
+        "q": "When will my parcel arrive if I live in Gilgit?",
+        "expected": [
+          "shipping-and-delivery#Delivery times"
+        ],
+        "got_top1": "faq#Do I need an account to place an order?",
+        "first_relevant_rank": null
+      },
+      {
+        "q": "Is delivery free for large orders?",
+        "expected": [
+          "shipping-and-delivery#Shipping charges (how much does shipping cost?)"
+        ],
+        "got_top1": "cancellation-policy#When can I cancel an order?",
+        "first_relevant_rank": 3
+      },
+      {
+        "q": "What happens if the courier can't reach me?",
+        "expected": [
+          "shipping-and-delivery#Failed delivery attempts"
+        ],
+        "got_top1": "shipping-and-delivery#Where we deliver",
+        "first_relevant_rank": 2
+      },
+      {
+        "q": "Can I exchange a jacket for a different size?",
+        "expected": [
+          "returns-and-refunds#Exchanges"
+        ],
+        "got_top1": "faq#What are your customer support hours?",
+        "first_relevant_rank": 3
+      },
+      {
+        "q": "What is your cancellation policy?",
+        "expected": [
+          "cancellation-policy#When can I cancel an order?",
+          "cancellation-policy#How to cancel"
+        ],
+        "got_top1": "cancellation-policy#Cancellations by the store",
+        "first_relevant_rank": 3
+      },
+      {
+        "q": "Why would the store cancel my order?",
+        "expected": [
+          "cancellation-policy#Cancellations by the store"
+        ],
+        "got_top1": "cancellation-policy#When can I cancel an order?",
+        "first_relevant_rank": 3
+      },
+      {
+        "q": "Can I pay with JazzCash?",
+        "expected": [
+          "faq#What payment methods do you accept?"
+        ],
+        "got_top1": "faq#Do I need an account to place an order?",
+        "first_relevant_rank": 2
+      }
+    ],
+    "bm25": [
+      {
+        "q": "When will my parcel arrive if I live in Gilgit?",
+        "expected": [
+          "shipping-and-delivery#Delivery times"
+        ],
+        "got_top1": "shipping-and-delivery#Tracking your parcel",
+        "first_relevant_rank": 4
+      },
+      {
+        "q": "Is delivery free for large orders?",
+        "expected": [
+          "shipping-and-delivery#Shipping charges (how much does shipping cost?)"
+        ],
+        "got_top1": "cancellation-policy#When can I cancel an order?",
+        "first_relevant_rank": 3
+      },
+      {
+        "q": "What happens if the courier can't reach me?",
+        "expected": [
+          "shipping-and-delivery#Failed delivery attempts"
+        ],
+        "got_top1": "cancellation-policy#How to cancel",
+        "first_relevant_rank": 3
+      },
+      {
+        "q": "How are cash on delivery orders refunded?",
+        "expected": [
+          "returns-and-refunds#Refund method and timing"
+        ],
+        "got_top1": "cancellation-policy#Refunds for cancelled orders",
+        "first_relevant_rank": 2
+      },
+      {
+        "q": "What is your cancellation policy?",
+        "expected": [
+          "cancellation-policy#When can I cancel an order?",
+          "cancellation-policy#How to cancel"
+        ],
+        "got_top1": "cancellation-policy#Cancellations by the store",
+        "first_relevant_rank": 3
+      },
+      {
+        "q": "Why would the store cancel my order?",
+        "expected": [
+          "cancellation-policy#Cancellations by the store"
+        ],
+        "got_top1": "cancellation-policy#When can I cancel an order?",
+        "first_relevant_rank": 3
+      },
+      {
+        "q": "Can I pay with JazzCash?",
+        "expected": [
+          "faq#What payment methods do you accept?"
+        ],
+        "got_top1": "returns-and-refunds#Return shipping costs",
+        "first_relevant_rank": 2
+      }
+    ],
+    "hybrid": [
+      {
+        "q": "When will my parcel arrive if I live in Gilgit?",
+        "expected": [
+          "shipping-and-delivery#Delivery times"
+        ],
+        "got_top1": "shipping-and-delivery#Failed delivery attempts",
+        "first_relevant_rank": 4
+      },
+      {
+        "q": "Is delivery free for large orders?",
+        "expected": [
+          "shipping-and-delivery#Shipping charges (how much does shipping cost?)"
+        ],
+        "got_top1": "cancellation-policy#When can I cancel an order?",
+        "first_relevant_rank": 3
+      },
+      {
+        "q": "What is your cancellation policy?",
+        "expected": [
+          "cancellation-policy#When can I cancel an order?",
+          "cancellation-policy#How to cancel"
+        ],
+        "got_top1": "cancellation-policy#Cancellations by the store",
+        "first_relevant_rank": 3
+      },
+      {
+        "q": "Why would the store cancel my order?",
+        "expected": [
+          "cancellation-policy#Cancellations by the store"
+        ],
+        "got_top1": "cancellation-policy#When can I cancel an order?",
+        "first_relevant_rank": 3
+      },
+      {
+        "q": "Can I pay with JazzCash?",
+        "expected": [
+          "faq#What payment methods do you accept?"
+        ],
+        "got_top1": "returns-and-refunds#Return shipping costs",
+        "first_relevant_rank": 2
+      }
+    ]
+  },
+  "abstention": {
+    "mode": "hybrid",
+    "answerable_passed_gate": "34/38",
+    "unanswerable_blocked": "7/8",
+    "wrongly_blocked": [
+      "When will my parcel arrive if I live in Gilgit?",
+      "What happens if the courier can't reach me?",
+      "Can I exchange a jacket for a different size?",
+      "Can I pay with JazzCash?"
+    ],
+    "wrongly_answered": [
+      "What is your Instagram account?"
+    ]
+  }
+}

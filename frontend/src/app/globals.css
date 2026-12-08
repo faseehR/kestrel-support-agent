@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* Kestrel palette: spruce ink, glacier paper, trail-blaze yellow (used sparingly). */
+/* Typefaces */
+:root {
+  --font-body: "Instrument Sans Variable";
+  --font-display-face: "Bricolage Grotesque Variable";
+}
+
+:root {
+  --paper: #f2f5f4;
+  --surface: #ffffff;
+  --ink: #17251f;
+  --ink-soft: #4b5b54;
+  --line: #d6dfdb;
+  --spruce: #1f4a3a;
+  --spruce-soft: #e3ece8;
+  --blaze: #f2b705;
+  --danger: #b42318;
+  --danger-soft: #fdecea;
+  --ok: #18794e;
+  --ok-soft: #e4f4ec;
+}
+
+:root:not([data-theme="light"]) {
+  @media (prefers-color-scheme: dark) {
+    --paper: #0f1714;
+    --surface: #16211c;
+    --ink: #e7eeeb;
+    --ink-soft: #9fb0a8;
+    --line: #2a3832;
+    --spruce: #7cc4a4;
+    --spruce-soft: #1d2d26;
+    --danger: #f97066;
+    --danger-soft: #3a1a17;
+    --ok: #5dd39e;
+    --ok-soft: #15301f;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-spruce: var(--spruce);
+  --color-spruce-soft: var(--spruce-soft);
+  --color-blaze: var(--blaze);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display-face), var(--font-body), system-ui, sans-serif;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--spruce);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+@keyframes trail-in {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
